@@ -58,9 +58,6 @@ Also exploring: REST API design, microservices fundamentals, TensorFlow, OpenCV,
 
 <div align="center">
 
-<img height="165" src="profile/stats.svg" alt="GitHub statistics" />
-<img height="165" src="profile/top-langs.svg" alt="Most used languages" />
-
 <br />
 <img src="https://streak-stats.demolab.com?user=vishalr-codes&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
