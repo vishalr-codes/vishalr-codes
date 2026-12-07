@@ -7,7 +7,7 @@ I enjoy turning ideas into useful software, from backend APIs and full-stack app
 
 <a href="https://github.com/vishalr-codes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/vishalr-codes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:vishalr0585@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=vishalr-codes&style=flat-square&color=7657ff" alt="Profile views" />
 </div>
@@ -57,8 +57,10 @@ Also exploring: REST API design, microservices fundamentals, TensorFlow, OpenCV,
 ## 📊 GitHub activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vishalr-codes&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalr-codes&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img height="165" src="profile/stats.svg" alt="GitHub statistics" />
+<img height="165" src="profile/top-langs.svg" alt="Most used languages" />
+
 <br />
 <img src="https://streak-stats.demolab.com?user=vishalr-codes&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
