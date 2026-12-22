@@ -34,7 +34,7 @@ Five characters, five areas of curiosity, one goal: keep learning and build thin
 - 🛠️ Interested in backend development, full-stack engineering, system design, cloud computing and applied AI.
 - 🌱 Currently strengthening my foundations through hands-on projects and continuous practice.
 - 🤝 I value readable code, thoughtful UI/UX, accessibility and practical problem-solving.
-- 🚀 I like taking projects beyond a basic demo and improving their usability, structure and reliability.
+
 
 ## 🧰 Tech I work with
 
